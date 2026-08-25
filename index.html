@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="炭火と天然だしにこだわるラーメン日向。毎日食べたくなる、静かな一杯を。">
+  <title>ラーメン日向 | 炭火と天然だしの一杯</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="ラーメン日向 ホーム">
+      <span class="brand-mark">日</span>
+      <span class="brand-copy"><strong>RAMEN HINATA</strong><small>ラーメン日向</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="#story">日向のこと</a>
+      <a href="#menu">お品書き</a>
+      <a href="#visit">店舗案内</a>
+      <a class="nav-reserve" href="#visit"><span>ご来店案内</span><b>↗</b></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">SINCE 2017 / KANDA, TOKYO</p>
+        <h1>今日の心に、<br><em>陽だまり</em>の一杯。</h1>
+        <p class="hero-lead">炭火で香りを重ね、天然だしで<br>芯をつくる。静かに、まっすぐに。</p>
+        <a class="text-link" href="#menu">お品書きを見る <span>↓</span></a>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1400&q=85" alt="香り豊かな醤油ラーメン" fetchpriority="high">
+          <div class="image-stamp">一<br>期<br>一<br>会</div>
+        </div>
+        <p class="vertical-note">一杯に、ひとつの物語。</p>
+      </div>
+      <div class="scroll-cue"><span>SCROLL</span><i></i></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-label reveal"><span>01</span><i></i><span>OUR PHILOSOPHY</span></div>
+      <div class="intro-grid">
+        <h2 class="display-title reveal">ひと口目より、<br><em>食べ終わり</em>が好き。</h2>
+        <div class="intro-text reveal">
+          <p>ラーメン日向は、派手さよりも記憶に残る味を目指しています。</p>
+          <p>国産鶏と煮干しを丁寧に炊いたスープ。香ばしく焼いた醤油だれ。季節に合わせて仕込む自家製麺。毎朝の仕込みから、最後の一滴まで。</p>
+          <a class="arrow-link" href="#menu">日向のこだわり <span>↗</span></a>
+        </div>
+      </div>
+      <div class="principles reveal">
+        <article><span>01</span><h3>炭火仕込み</h3><p>焼豚も、野菜も。炭火で香りを纏わせます。</p></article>
+        <article><span>02</span><h3>天然だし</h3><p>鶏と煮干し、昆布。素材の輪郭を重ねて。</p></article>
+        <article><span>03</span><h3>毎朝の自家製麺</h3><p>その日のスープに合わせて、粉を配合します。</p></article>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-pad">
+        <div class="section-heading reveal"><div class="section-label"><span>02</span><i></i><span>MENU</span></div><p>定番は、定番であるために。<br>季節の一杯もご用意しています。</p></div>
+        <div class="menu-grid">
+          <article class="menu-card menu-card-feature reveal">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=1200&q=85" alt="日向醤油そば"></div>
+            <div class="menu-meta"><div><span class="menu-tag">SIGNATURE</span><h3>日向醤油そば</h3><p>鶏と煮干しの清湯スープ</p></div><strong>¥980</strong></div>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1603909223429-69bb7101f420?auto=format&fit=crop&w=900&q=85" alt="炙り焼豚そば"></div>
+            <div class="menu-meta"><div><span class="menu-tag">POPULAR</span><h3>炙り焼豚そば</h3><p>香ばしい肩ロースを三枚</p></div><strong>¥1,280</strong></div>
+          </article>
+          <article class="menu-card reveal">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=900&q=85" alt="季節の塩そば"></div>
+            <div class="menu-meta"><div><span class="menu-tag">SEASONAL</span><h3>季節の塩そば</h3><p>柚子と貝だしの澄んだ味</p></div><strong>¥1,100</strong></div>
+          </article>
+        </div>
+        <div class="menu-footer reveal"><span>※価格はすべて税込です</span><a class="arrow-link" href="#visit">店舗でのご案内 <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="seasonal section-pad">
+      <div class="seasonal-image reveal"><img src="https://images.unsplash.com/photo-1568096889942-6eedde686635?auto=format&fit=crop&w=1200&q=85" alt="季節の限定ラーメン"></div>
+      <div class="seasonal-copy reveal"><p class="eyebrow">LIMITED / 08.01 — 09.30</p><h2>冷やし<br><em>すだち</em>そば</h2><p>暑い日にこそ、軽やかなだしを。すだちの香りと、冷たい煮干しだし。夏の終わりまでの限定です。</p><a class="text-link" href="#visit">季節の一杯を味わう <span>↗</span></a></div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="section-label reveal"><span>03</span><i></i><span>VISIT US</span></div>
+      <div class="visit-grid">
+        <div class="visit-copy reveal"><h2 class="display-title">暖簾をくぐる、<br><em>小さな旅。</em></h2><p>神田駅から歩いて4分。路地裏の青い暖簾が目印です。おひとりでも、仕事帰りにも、どうぞ気軽に。</p><a class="solid-button" href="https://maps.google.com/?q=神田駅" target="_blank" rel="noreferrer">Google Mapで見る <span>↗</span></a></div>
+        <dl class="hours reveal"><div><dt>ADDRESS</dt><dd>東京都千代田区内神田 3-8-4<br>日向ビル 1F</dd></div><div><dt>HOURS</dt><dd>11:30 — 15:00<br>17:30 — 22:00</dd></div><div><dt>CLOSED</dt><dd>日曜・祝日</dd></div><div><dt>CONTACT</dt><dd><a href="tel:03-1234-5678">03 1234 5678</a></dd></div></dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">日</span><div><strong>ラーメン日向</strong><small>RAMEN HINATA</small></div></div><p>一杯に、ひとつの物語。</p><div class="footer-bottom"><span>© 2026 RAMEN HINATA</span><a href="#top">PAGE TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
